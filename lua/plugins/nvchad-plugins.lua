@@ -79,6 +79,7 @@ return {
     cmd = { "NvimTreeToggle", "NvimTreeFocus" },
     opts = {
       view = { side = "right" },
+      filters = { git_ignored = false },
     },
     keys = {
       {
