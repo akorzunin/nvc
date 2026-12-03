@@ -1,6 +1,10 @@
 return {
   { import = "nvchad.blink.lazyspec" },
   {
+    "saghen/blink.cmp",
+    opts = { completion = { list = { selection = { auto_insert = false } } } },
+  },
+  {
     "nvchad/ui",
     config = function()
       require "nvchad"
